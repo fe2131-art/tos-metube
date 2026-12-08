@@ -1,0 +1,138 @@
+# ============================================================
+# Multilingual file for the MeTube TOS 7 Docker application.
+# File name MUST be: metube.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube 是一款为 TerraMaster NAS 打造的开源 yt-dlp Web 界面：将 YouTube 或数百个其他网站的链接粘贴进来，即可把视频、音频、字幕和缩略图下载到 NAS。基于 MeTube 官方容器镜像打包（AGPL-3.0 许可证），单个容器即是完整安装，无需外部数据库。MeTube 没有内置登录：任何能访问该端口的人都可以添加下载任务并管理队列，因此请仅在可信局域网中使用，不要暴露到局域网之外。下载文件和状态保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份，并妥善保管备份（其中可能包含您上传的 Cookie）。请仅下载您有权下载的内容。"
+
+[zh-hk]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube 是一款為 TerraMaster NAS 打造的開源 yt-dlp Web 介面：將 YouTube 或數百個其他網站的連結貼上，即可把影片、音訊、字幕和縮圖下載到 NAS。基於 MeTube 官方容器映像打包（AGPL-3.0 授權），單個容器即是完整安裝，無需外部資料庫。MeTube 沒有內置登入：任何能存取該連接埠的人都可以新增下載工作並管理佇列，因此請僅在可信區域網路中使用，不要暴露到區域網路之外。下載檔案和狀態保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份，並妥善保管備份（其中可能包含您上傳的 Cookie）。請僅下載您有權下載的內容。"
+
+[en-us]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube is an open-source web interface for yt-dlp for your TerraMaster NAS: paste a link from YouTube or hundreds of other sites and download video, audio, subtitles and thumbnails to your NAS. Packaged from the official MeTube container image (AGPL-3.0 license), a single container is a complete installation with no external database needed. MeTube has no built-in login: anyone who can reach the port can queue downloads and manage the queue, so use it only on a trusted LAN and do not expose it beyond the LAN. Downloads and state are stored in the TOS data folder; back it up with the rest of your NAS data and keep the backup private, as it may contain cookies you uploaded. Download only content you are entitled to download."
+
+[ko-kr]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube는 TerraMaster NAS를 위한 오픈소스 yt-dlp 웹 인터페이스입니다. YouTube나 수백 개의 다른 사이트 링크를 붙여 넣으면 비디오, 오디오, 자막, 썸네일을 NAS에 다운로드할 수 있습니다. MeTube 공식 컨테이너 이미지(AGPL-3.0 라이선스)로 패키징되었으며 단일 컨테이너가 완전한 설치이고 외부 데이터베이스가 필요 없습니다. MeTube에는 내장 로그인이 없습니다. 포트에 접근할 수 있는 누구나 다운로드를 큐에 넣고 큐를 관리할 수 있으므로 신뢰할 수 있는 LAN에서만 사용하고 LAN 밖에 노출하지 마세요. 다운로드와 상태는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하고, 업로드한 쿠키가 포함될 수 있으니 백업은 비공개로 보관하세요. 다운로드할 권리가 있는 콘텐츠만 다운로드하세요."
+
+[ja-jp]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube は TerraMaster NAS のためのオープンソースの yt-dlp Web インターフェースです。YouTube や数百の他のサイトのリンクを貼り付けると、動画・音声・字幕・サムネイルを NAS にダウンロードできます。MeTube 公式コンテナイメージ（AGPL-3.0 ライセンス）でパッケージ化され、単一コンテナで完全なインストールとなり、外部データベースは不要です。MeTube にはログイン機能がありません。ポートに到達できる誰でもダウンロードをキューに入れて管理できてしまうため、信頼できる LAN 内でのみ使用し、LAN 外へ公開しないでください。ダウンロードと状態は TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップし、アップロードした Cookie が含まれる場合があるためバックアップは非公開に保ってください。ダウンロードする権利のあるコンテンツのみをダウンロードしてください。"
+
+[de-de]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube ist eine Open-Source-Weboberfläche für yt-dlp für Ihr TerraMaster NAS: Fügen Sie einen Link von YouTube oder Hunderten anderer Seiten ein und laden Sie Video, Audio, Untertitel und Vorschaubilder auf Ihr NAS herunter. Gepackt aus dem offiziellen MeTube-Container-Image (AGPL-3.0-Lizenz) ist ein einzelner Container eine vollständige Installation ohne externe Datenbank. MeTube hat keine eingebaute Anmeldung: Jeder, der den Port erreicht, kann Downloads einreihen und die Warteschlange verwalten, nutzen Sie es daher nur in einem vertrauenswürdigen LAN und legen Sie es nicht außerhalb des LAN offen. Downloads und Zustand werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten und halten Sie die Sicherung privat, da sie von Ihnen hochgeladene Cookies enthalten kann. Laden Sie nur Inhalte herunter, zu deren Download Sie berechtigt sind."
+
+[fr-fr]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube est une interface web open source pour yt-dlp pour votre NAS TerraMaster : collez un lien YouTube ou de centaines d'autres sites et téléchargez vidéo, audio, sous-titres et miniatures sur votre NAS. Empaqueté à partir de l'image de conteneur officielle MeTube (licence AGPL-3.0), un seul conteneur constitue une installation complète sans base de données externe. MeTube n'a pas de connexion intégrée : toute personne pouvant atteindre le port peut mettre des téléchargements en file et gérer la file, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez pas au-delà. Les téléchargements et l'état sont stockés dans le dossier de données TOS ; sauvegardez-le avec le reste des données du NAS et gardez la sauvegarde privée, car elle peut contenir des cookies que vous avez téléversés. Ne téléchargez que du contenu que vous êtes autorisé à télécharger."
+
+[it-it]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube è un'interfaccia web open source per yt-dlp per il tuo NAS TerraMaster: incolla un link di YouTube o di centinaia di altri siti e scarica video, audio, sottotitoli e miniature sul NAS. Pacchettizzato dall'immagine container ufficiale MeTube (licenza AGPL-3.0), un singolo contenitore è un'installazione completa senza database esterno. MeTube non ha un accesso integrato: chiunque possa raggiungere la porta può accodare download e gestire la coda, quindi usalo solo su una LAN affidabile e non esporlo oltre la LAN. Download e stato sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS e mantieni il backup privato, poiché può contenere cookie caricati da te. Scarica solo contenuti che hai il diritto di scaricare."
+
+[es-es]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube es una interfaz web de código abierto para yt-dlp para tu NAS TerraMaster: pega un enlace de YouTube o de cientos de otros sitios y descarga vídeo, audio, subtítulos y miniaturas en tu NAS. Empaquetado desde la imagen de contenedor oficial de MeTube (licencia AGPL-3.0), un solo contenedor es una instalación completa sin base de datos externa. MeTube no tiene inicio de sesión integrado: cualquiera que pueda llegar al puerto puede poner descargas en cola y gestionar la cola, así que úsalo solo en una LAN de confianza y no lo expongas fuera de la LAN. Las descargas y el estado se guardan en la carpeta de datos de TOS; haz una copia de seguridad junto con el resto de datos del NAS y mantén la copia en privado, ya que puede contener cookies que hayas subido. Descarga solo contenido que tengas derecho a descargar."
+
+[hu-hu]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "A MeTube egy nyílt forráskódú webes felület a yt-dlp-hez a TerraMaster NAS-hoz: illesszen be egy YouTube- vagy több száz más oldalról származó hivatkozást, és töltse le a videót, hangot, feliratokat és bélyegképeket a NAS-ra. A hivatalos MeTube konténerképből csomagolva (AGPL-3.0 licenc) egyetlen konténer teljes telepítést ad külső adatbázis nélkül. A MeTube-nak nincs beépített bejelentkezése: bárki, aki eléri a portot, letöltéseket állíthat sorba és kezelheti a sort, ezért csak megbízható LAN-on használja, és ne tegye elérhetővé a LAN-on kívül. A letöltések és az állapot a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt, és tartsa a mentést privátan, mert tartalmazhatja az Ön által feltöltött sütiket. Csak olyan tartalmat töltsön le, amelynek letöltésére jogosult."
+
+[pl-pl]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube to otwartoźródłowy interfejs webowy dla yt-dlp na Twój NAS TerraMaster: wklej link z YouTube lub setek innych witryn i pobieraj wideo, audio, napisy i miniatury na NAS. Spakowany z oficjalnego obrazu kontenera MeTube (licencja AGPL-3.0), pojedynczy kontener to kompletna instalacja bez zewnętrznej bazy danych. MeTube nie ma wbudowanego logowania: każdy, kto może dotrzeć do portu, może kolejkować pobrania i zarządzać kolejką, więc używaj go tylko w zaufanej sieci LAN i nie wystawiaj poza LAN. Pobrane pliki i stan są przechowywane w folderze danych TOS; twórz jego kopię zapasową wraz z resztą danych NAS i trzymaj ją prywatnie, ponieważ może zawierać przesłane przez Ciebie pliki cookie. Pobieraj tylko treści, do których pobrania masz prawo."
+
+[tr-tr]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube, TerraMaster NAS'ınız için yt-dlp'ye yönelik açık kaynaklı bir web arayüzüdür: YouTube'dan veya yüzlerce başka siteden bir bağlantı yapıştırın ve video, ses, altyazı ve küçük resimleri NAS'ınıza indirin. Resmi MeTube konteyner görüntüsünden paketlenmiştir (AGPL-3.0 lisansı); tek bir konteyner, harici veritabanı gerektirmeyen eksiksiz bir kurulumdur. MeTube'un yerleşik oturum açması yoktur: bağlantı noktasına ulaşabilen herkes indirmeleri kuyruğa alabilir ve kuyruğu yönetebilir, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve LAN dışına açmayın. İndirmeler ve durum TOS veri klasöründe saklanır; NAS verilerinin geri kalanıyla birlikte yedekleyin ve yüklediğiniz çerezleri içerebileceği için yedeği gizli tutun. Yalnızca indirme hakkınız olan içerikleri indirin."
+
+[ru-ru]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube — это веб-интерфейс с открытым исходным кодом для yt-dlp для вашего TerraMaster NAS: вставьте ссылку с YouTube или сотен других сайтов и скачивайте видео, аудио, субтитры и миниатюры на NAS. Упаковано из официального образа контейнера MeTube (лицензия AGPL-3.0); один контейнер — это полная установка без внешней базы данных. У MeTube нет встроенного входа: любой, кто может достичь порта, может ставить загрузки в очередь и управлять очередью, поэтому используйте его только в доверенной локальной сети и не открывайте за её пределы. Загрузки и состояние хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS и храните копию приватно, так как она может содержать загруженные вами файлы cookie. Скачивайте только контент, который вы вправе скачивать."
+
+[pt-pt]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "O MeTube é uma interface web de código aberto para o yt-dlp para o seu NAS TerraMaster: cole uma ligação do YouTube ou de centenas de outros sites e transfira vídeo, áudio, legendas e miniaturas para o NAS. Empacotado a partir da imagem de contentor oficial do MeTube (licença AGPL-3.0), um único contentor é uma instalação completa sem base de dados externa. O MeTube não tem início de sessão incorporado: qualquer pessoa que consiga chegar à porta pode colocar transferências em fila e gerir a fila, por isso use-o apenas numa LAN de confiança e não o exponha fora da LAN. As transferências e o estado são guardados na pasta de dados TOS; faça cópia de segurança com o resto dos dados do NAS e mantenha a cópia privada, pois pode conter cookies que carregou. Transfira apenas conteúdo que tem direito de transferir."
+
+[cs-cz]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube je open-source webové rozhraní pro yt-dlp pro váš TerraMaster NAS: vložte odkaz z YouTube nebo stovek dalších webů a stahujte video, zvuk, titulky a náhledy na NAS. Zabalené z oficiálního kontejnerového obrazu MeTube (licence AGPL-3.0) tvoří jeden kontejner kompletní instalaci bez externí databáze. MeTube nemá vestavěné přihlášení: každý, kdo dosáhne na port, může řadit stahování a spravovat frontu, používejte jej tedy pouze v důvěryhodné síti LAN a nevystavujte jej mimo LAN. Stažené soubory a stav jsou uloženy ve složce dat TOS; zálohujte ji se zbytkem dat NAS a zálohu uchovávejte soukromě, protože může obsahovat vámi nahrané soubory cookie. Stahujte pouze obsah, který jste oprávněni stahovat."
+
+[da-dk]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube er en open source-webgrænseflade til yt-dlp til din TerraMaster NAS: indsæt et link fra YouTube eller hundredvis af andre sider, og download video, lyd, undertekster og miniaturebilleder til din NAS. Pakket fra det officielle MeTube-containerimage (AGPL-3.0-licens) er en enkelt container en komplet installation uden ekstern database. MeTube har ingen indbygget login: enhver, der kan nå porten, kan sætte downloads i kø og administrere køen, så brug den kun på et betroet LAN, og udstil den ikke uden for LAN'et. Downloads og tilstand gemmes i TOS-datamappen; sikkerhedskopiér den med resten af dine NAS-data, og hold sikkerhedskopien privat, da den kan indeholde cookies, du har uploadet. Download kun indhold, du har ret til at downloade."
+
+[nl-nl]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube is een open-source webinterface voor yt-dlp voor uw TerraMaster NAS: plak een link van YouTube of honderden andere sites en download video, audio, ondertitels en miniaturen naar uw NAS. Verpakt uit de officiële MeTube-containerimage (AGPL-3.0-licentie) is één container een complete installatie zonder externe database. MeTube heeft geen ingebouwde login: iedereen die de poort kan bereiken, kan downloads in de wachtrij zetten en de wachtrij beheren, gebruik het dus alleen op een vertrouwd LAN en stel het niet bloot buiten het LAN. Downloads en status worden opgeslagen in de TOS-gegevensmap; maak er een back-up van met de rest van uw NAS-gegevens en houd de back-up privé, omdat deze door u geüploade cookies kan bevatten. Download alleen inhoud die u mag downloaden."
+
+[nb-no]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube er et åpen kildekode-webgrensesnitt for yt-dlp for din TerraMaster NAS: lim inn en lenke fra YouTube eller hundrevis av andre nettsteder og last ned video, lyd, undertekster og miniatyrbilder til NAS-en. Pakket fra det offisielle MeTube-containerbildet (AGPL-3.0-lisens) er én container en komplett installasjon uten ekstern database. MeTube har ingen innebygd pålogging: alle som kan nå porten, kan sette nedlastinger i kø og administrere køen, så bruk den bare på et pålitelig LAN og ikke eksponer den utenfor LAN-et. Nedlastinger og tilstand lagres i TOS-datamappen; sikkerhetskopier den med resten av NAS-dataene og hold sikkerhetskopien privat, da den kan inneholde informasjonskapsler du har lastet opp. Last bare ned innhold du har rett til å laste ned."
+
+[sv-se]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube är ett webbgränssnitt med öppen källkod för yt-dlp för din TerraMaster NAS: klistra in en länk från YouTube eller hundratals andra webbplatser och ladda ner video, ljud, undertexter och miniatyrer till din NAS. Paketerat från den officiella MeTube-containeravbilden (AGPL-3.0-licens) är en enda container en komplett installation utan extern databas. MeTube har ingen inbyggd inloggning: alla som kan nå porten kan köa nedladdningar och hantera kön, så använd den bara på ett pålitligt LAN och exponera den inte utanför LAN:et. Nedladdningar och tillstånd lagras i TOS-datamappen; säkerhetskopiera den med resten av dina NAS-data och håll säkerhetskopian privat, eftersom den kan innehålla cookies du laddat upp. Ladda bara ner innehåll du har rätt att ladda ner."
+
+[el-gr]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "Το MeTube είναι μια διεπαφή ιστού ανοιχτού κώδικα για το yt-dlp για το TerraMaster NAS σας: επικολλήστε έναν σύνδεσμο από το YouTube ή εκατοντάδες άλλους ιστότοπους και κατεβάστε βίντεο, ήχο, υπότιτλους και μικρογραφίες στο NAS σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ MeTube (άδεια AGPL-3.0), ένα μόνο κοντέινερ είναι μια πλήρης εγκατάσταση χωρίς εξωτερική βάση δεδομένων. Το MeTube δεν έχει ενσωματωμένη σύνδεση: όποιος μπορεί να φτάσει στη θύρα μπορεί να βάλει λήψεις σε ουρά και να διαχειριστεί την ουρά, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε εκτός LAN. Οι λήψεις και η κατάσταση αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS και κρατήστε το ιδιωτικό, καθώς μπορεί να περιέχει cookies που ανεβάσατε. Κατεβάζετε μόνο περιεχόμενο που δικαιούστε να κατεβάσετε."
+
+[ro-ro]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube este o interfață web open-source pentru yt-dlp pentru NAS-ul dvs. TerraMaster: lipiți un link de pe YouTube sau de pe sute de alte site-uri și descărcați video, audio, subtitrări și miniaturi pe NAS. Împachetat din imaginea oficială de container MeTube (licență AGPL-3.0), un singur container este o instalare completă fără bază de date externă. MeTube nu are autentificare încorporată: oricine poate ajunge la port poate pune descărcări în coadă și gestiona coada, așa că folosiți-l doar într-o rețea LAN de încredere și nu-l expuneți în afara LAN-ului. Descărcările și starea sunt stocate în folderul de date TOS; faceți o copie de rezervă împreună cu restul datelor NAS și păstrați copia privată, deoarece poate conține cookie-uri încărcate de dvs. Descărcați doar conținut pe care aveți dreptul să-l descărcați."
+
+[th-th]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube คือเว็บอินเทอร์เฟซโอเพนซอร์สสำหรับ yt-dlp สำหรับ TerraMaster NAS ของคุณ: วางลิงก์จาก YouTube หรือเว็บไซต์อื่น ๆ อีกหลายร้อยแห่ง แล้วดาวน์โหลดวิดีโอ เสียง คำบรรยาย และภาพขนาดย่อไปยัง NAS ของคุณ บรรจุจากอิมเมจคอนเทนเนอร์ MeTube อย่างเป็นทางการ (สัญญาอนุญาต AGPL-3.0) คอนเทนเนอร์เดียวคือการติดตั้งที่สมบูรณ์โดยไม่ต้องใช้ฐานข้อมูลภายนอก MeTube ไม่มีระบบเข้าสู่ระบบในตัว: ใครก็ตามที่เข้าถึงพอร์ตได้สามารถเพิ่มการดาวน์โหลดลงคิวและจัดการคิวได้ ดังนั้นใช้เฉพาะใน LAN ที่เชื่อถือได้และอย่าเปิดออกนอก LAN การดาวน์โหลดและสถานะถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS สำรองข้อมูลพร้อมกับข้อมูล NAS ที่เหลือและเก็บข้อมูลสำรองไว้เป็นส่วนตัว เนื่องจากอาจมีคุกกี้ที่คุณอัปโหลด ดาวน์โหลดเฉพาะเนื้อหาที่คุณมีสิทธิ์ดาวน์โหลดเท่านั้น"
+
+[vi-vn]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube là giao diện web mã nguồn mở cho yt-dlp dành cho NAS TerraMaster của bạn: dán liên kết từ YouTube hoặc hàng trăm trang web khác và tải video, âm thanh, phụ đề và hình thu nhỏ xuống NAS. Được đóng gói từ hình ảnh container MeTube chính thức (giấy phép AGPL-3.0), một container duy nhất là bản cài đặt hoàn chỉnh không cần cơ sở dữ liệu bên ngoài. MeTube không có đăng nhập tích hợp: bất kỳ ai có thể truy cập cổng đều có thể xếp hàng tải xuống và quản lý hàng đợi, vì vậy chỉ sử dụng trên LAN đáng tin cậy và không để lộ ra ngoài LAN. Tải xuống và trạng thái được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần còn lại của dữ liệu NAS và giữ bản sao lưu riêng tư vì nó có thể chứa cookie bạn đã tải lên. Chỉ tải nội dung bạn có quyền tải xuống."
+
+[id-id]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube adalah antarmuka web sumber terbuka untuk yt-dlp untuk NAS TerraMaster Anda: tempel tautan dari YouTube atau ratusan situs lain dan unduh video, audio, subtitle, dan gambar mini ke NAS Anda. Dikemas dari image kontainer MeTube resmi (lisensi AGPL-3.0), satu kontainer adalah instalasi lengkap tanpa basis data eksternal. MeTube tidak memiliki login bawaan: siapa pun yang dapat mencapai port dapat mengantrekan unduhan dan mengelola antrean, jadi gunakan hanya di LAN tepercaya dan jangan mengeksposnya ke luar LAN. Unduhan dan status disimpan di folder data TOS; cadangkan bersama data NAS lainnya dan jaga cadangan tetap pribadi, karena mungkin berisi cookie yang Anda unggah. Unduh hanya konten yang berhak Anda unduh."
+
+[ar-sa]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube هي واجهة ويب مفتوحة المصدر لـ yt-dlp لجهاز TerraMaster NAS الخاص بك: الصق رابطًا من YouTube أو مئات المواقع الأخرى ونزّل الفيديو والصوت والترجمات والصور المصغرة إلى NAS. مُعبأة من صورة حاوية MeTube الرسمية (ترخيص AGPL-3.0)، حاوية واحدة هي تثبيت كامل دون الحاجة إلى قاعدة بيانات خارجية. لا يحتوي MeTube على تسجيل دخول مدمج: يمكن لأي شخص يصل إلى المنفذ وضع التنزيلات في قائمة الانتظار وإدارتها، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرّضه خارج الشبكة المحلية. تُحفظ التنزيلات والحالة في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS واحتفظ بالنسخة الاحتياطية خاصة، فقد تحتوي على ملفات تعريف ارتباط حمّلتها. نزّل فقط المحتوى الذي يحق لك تنزيله."
+
+[he-il]
+name = "MeTube"
+auth = "__PUBLISHER__"
+descript = "MeTube הוא ממשק אינטרנט בקוד פתוח עבור yt-dlp עבור TerraMaster NAS שלכם: הדביקו קישור מ-YouTube או ממאות אתרים אחרים והורידו וידאו, שמע, כתוביות ותמונות ממוזערות ל-NAS. ארוז מתמונת המכולה הרשמית של MeTube (רישיון AGPL-3.0), מכולה אחת היא התקנה מלאה ללא מסד נתונים חיצוני. ל-MeTube אין התחברות מובנית: כל מי שיכול להגיע לפורט יכול להוסיף הורדות לתור ולנהל את התור, לכן השתמשו בו רק ברשת LAN מהימנה ואל תחשפו אותו מחוץ ל-LAN. ההורדות והמצב נשמרים בתיקיית הנתונים של TOS; גבו אותה עם שאר נתוני ה-NAS ושמרו על הגיבוי פרטי, מכיוון שהוא עשוי להכיל עוגיות שהעליתם. הורידו רק תוכן שאתם רשאים להוריד."
+

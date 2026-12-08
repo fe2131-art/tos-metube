@@ -1,0 +1,51 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official MeTube image, latest stable release
+    # 2026.12.07 (the self-hosted web UI for yt-dlp is
+    # one Python container, AGPL-3.0, port 8081).
+    image: ghcr.io/alexta69/metube:2026.12.07
+    container_name: __APP_ID__
+    hostname: metube
+    restart: unless-stopped
+    volumes:
+      # Official layout: /downloads holds the downloaded
+      # files and, in its .metube subfolder, the queue,
+      # history, subscriptions and any uploaded cookies.
+      # It is the TOS data folder itself. Back the whole
+      # folder up with the rest of the NAS data and keep
+      # the backup private.
+      - /Volume1/DockerAppData/__APP_ID__/data:/downloads
+    # Web interface only (port 8081 inside the container).
+    ports:
+      - "18133:8081"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+      # Upstream's documented file-permission ids: the
+      # entrypoint starts as root, fixes ownership of
+      # /downloads, then drops to this uid/gid via gosu.
+      - PUID=1000
+      - PGID=1000
+    # No command: override — the image entrypoint boots
+    # the server as-is. MeTube has no built-in login:
+    # anyone who can reach the port can queue downloads
+    # and manage the queue, so the .lang says to use it
+    # only on a trusted LAN and not expose it beyond
+    # the LAN, in all 26 languages. No account or fixed
+    # secret is packaged, and no external database is
+    # needed (state lives in /downloads/.metube).
+    healthcheck:
+      # The image's own probe (curl GET of /), restated
+      # with --noproxy and 127.0.0.1 so a proxy variable
+      # in the environment cannot divert it.
+      test: ["CMD", "curl", "--noproxy", "*", "-fsS", "http://127.0.0.1:8081/"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 20s
+
+x-app-meta:
+  web:
+    port: 18133
+    protocol: http
