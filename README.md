@@ -1,50 +1,32 @@
-# MeTube for TOS 7 (TerraMaster App Center package)
+# metube for TOS 7 (TerraMaster App Center package)
 
-A TOS 7 **Docker application package** for
-[MeTube](https://github.com/alexta69/metube) — the open-source
-web interface for yt-dlp: paste a link from YouTube or hundreds
-of other sites and download video, audio, subtitles and
-thumbnails straight to your NAS, including playlists, channels
-and subscriptions — for TerraMaster NAS devices running TOS 7.0+.
-
-Single container, no external database. Packaged from the
-official MeTube container image,
-`ghcr.io/alexta69/metube:2026.12.07` (package version is
-2026.12.07, upstream calendar versioning).
-
-## License
-
-MeTube is licensed under the **AGPL-3.0** license (see
-`upstream-LICENSE.txt`). There is no commercial carve-out in
-the shipped image.
-
-## First run
-
-MeTube has no built-in login and no account is packaged:
-anyone who can reach the port can queue downloads and manage
-the queue. Use it only on a trusted LAN and do not expose it
-beyond the LAN. Download only content you are entitled to.
-
-Downloaded files and the queue/history state (in the
-`.metube` subfolder, which may hold uploaded cookies) live in
-the TOS data folder. Back the whole TOS data folder up with
-the rest of the NAS data, and keep the backup private.
-
-Only the web interface port is published (18133 → 8081).
+A TOS 7 Docker application package for metube 2026.12.07,
+packaged unmodified from the official upstream Docker image.
+Official site: https://github.com/alexta69/metube
+Help / documentation: https://github.com/alexta69/metube
+Publisher: fe2131-art
 
 ## Package contents
 
-The submitted package (`metube-fe2131art.tar.gz`, attached to
-this repository's Releases) follows the TOS 7 Application
-Development Guide: `config.ini`, `metube-fe2131art.lang`,
-`metube-fe2131art.svg` and `docker-compose.yml` at the archive
-root. Rebuild it deterministically with:
+The submitted package (`metube-fe2131art.tar.gz`, attached to this
+repository's Releases) contains exactly four files at the root:
+`config.ini`, `metube-fe2131art.lang`, `metube-fe2131art.svg` and
+`docker-compose.yml`, per Chapter 9 of the TOS 7 Application
+Development Guide. This repository holds the package sources
+(`src/`), the build script (`build_packages.py`) and the upstream
+licence text (`upstream-LICENSE.txt`).
 
-```bash
-python3 build_packages.py
-```
+## Privacy policy
 
-## Support
+Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data, and no data is shared with third parties except as stated in the third-party API disclosure below. Data is retained until the user deletes it in the application or uninstalls with data deletion; users can access, correct and delete their data through the application and the NAS file manager, which is also the deletion channel. Security measures: keep the NAS and this application updated and use it on a trusted network as described above. Licence: packaged unmodified from the official upstream Docker image under the AGPL-3.0 licence; the full licence text is in the public source repository (upstream-LICENSE.txt) and all trademarks belong to their owners. Third-party API disclosure: MeTube downloads media from the URLs the user submits (via yt-dlp) to this NAS; it sends no analytics or telemetry and no other data off the NAS. Root-start exemption: the upstream entrypoint must start as root to fix ownership of the downloads folder; it then drops privileges with gosu and the server runs as the unprivileged user (uid 1000).
 
-- MeTube project:
-  https://github.com/alexta69/metube
+## Licence
+
+Upstream licence: AGPL-3.0
+(full text in `upstream-LICENSE.txt`). This packaging is not
+affiliated with or endorsed by the upstream project; all
+trademarks belong to their owners.
+
+## Third-party API disclosure
+
+Third-party API disclosure: MeTube downloads media from the URLs the user submits (via yt-dlp) to this NAS; it sends no analytics or telemetry and no other data off the NAS.

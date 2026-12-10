@@ -5,17 +5,25 @@ services:
     # Official MeTube image, latest stable release
     # 2026.12.07 (the self-hosted web UI for yt-dlp is
     # one Python container, AGPL-3.0, port 8081).
-    image: ghcr.io/alexta69/metube:2026.12.07
+    image: alexta69/metube:2026.12.07
     container_name: __APP_ID__
     hostname: metube
     restart: unless-stopped
+    # user: "0:0" is DELIBERATE and required by the
+    # upstream image design: its entrypoint must start
+    # as root to fix ownership of /downloads, then it
+    # drops privileges with gosu to PUID/PGID 1000 and
+    # the server itself runs unprivileged. This
+    # root-start reason is disclosed in the .lang and
+    # in the listing Remarks.
+    user: "0:0"
+    # Official layout: /downloads holds the downloaded
+    # files and, in its .metube subfolder, the queue,
+    # history, subscriptions and any uploaded cookies.
+    # It is the TOS data folder itself. Back the whole
+    # folder up with the rest of the NAS data and keep
+    # the backup private.
     volumes:
-      # Official layout: /downloads holds the downloaded
-      # files and, in its .metube subfolder, the queue,
-      # history, subscriptions and any uploaded cookies.
-      # It is the TOS data folder itself. Back the whole
-      # folder up with the rest of the NAS data and keep
-      # the backup private.
       - /Volume1/DockerAppData/__APP_ID__/data:/downloads
     # Web interface only (port 8081 inside the container).
     ports:
