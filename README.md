@@ -1,9 +1,10 @@
 # metube for TOS 7 (TerraMaster App Center package)
 
-A TOS 7 Docker application package for metube 2026.12.07,
+A TOS 7 Docker application package for metube 2026.12.07-1,
 packaged unmodified from the official upstream Docker image.
 Official site: https://github.com/alexta69/metube
 Help / documentation: https://github.com/alexta69/metube
+Source repository: https://github.com/fe2131-art/tos-metube
 Publisher: fe2131-art
 
 ## Package contents
@@ -18,7 +19,7 @@ licence text (`upstream-LICENSE.txt`).
 
 ## Privacy policy
 
-Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data, and no data is shared with third parties except as stated in the third-party API disclosure below. Data is retained until the user deletes it in the application or uninstalls with data deletion; users can access, correct and delete their data through the application and the NAS file manager, which is also the deletion channel. Security measures: keep the NAS and this application updated and use it on a trusted network as described above. Licence: packaged unmodified from the official upstream Docker image under the AGPL-3.0 licence; the full licence text is in the public source repository (upstream-LICENSE.txt) and all trademarks belong to their owners. Third-party API disclosure: MeTube downloads media from the URLs the user submits (via yt-dlp) to this NAS; it sends no analytics or telemetry and no other data off the NAS. Root-start exemption: the upstream entrypoint must start as root to fix ownership of the downloads folder; it then drops privileges with gosu and the server runs as the unprivileged user (uid 1000).
+Privacy policy: this package stores all application data only in its TOS data folder on this NAS. The packager collects no personal data. Retention period: data is retained only until the user deletes it in the application or uninstalls with data deletion; nothing is retained by the packager. User rights: users can access, correct and delete all of their data at any time through the application and the NAS file manager. Deletion channel: delete the data in the application, remove the app data folder in the NAS file manager, or uninstall with data deletion. Third-party sharing: no data is shared with third parties except as stated in the third-party API disclosure below, and the data actually sent at runtime is limited to what that disclosure states. Security measures: keep the NAS and this application updated, protect the NAS account with a strong password, and use the application on a trusted network as described above. Privacy policy URL: https://github.com/fe2131-art/tos-metube#privacy-policy Licence: packaged unmodified from the official upstream Docker image under the AGPL-3.0 licence; the full licence text and attribution are in the public source repository https://github.com/fe2131-art/tos-metube (upstream-LICENSE.txt) and all trademarks belong to their owners. Third-party API disclosure: MeTube downloads media from the URLs the user submits (via yt-dlp) to this NAS; it sends no analytics or telemetry and no other data off the NAS.
 
 ## Licence
 

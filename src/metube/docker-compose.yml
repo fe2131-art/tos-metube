@@ -9,14 +9,11 @@ services:
     container_name: __APP_ID__
     hostname: metube
     restart: unless-stopped
-    # user: "0:0" is DELIBERATE and required by the
-    # upstream image design: its entrypoint must start
-    # as root to fix ownership of /downloads, then it
-    # drops privileges with gosu to PUID/PGID 1000 and
-    # the server itself runs unprivileged. This
-    # root-start reason is disclosed in the .lang and
-    # in the listing Remarks.
-    user: "0:0"
+    # Non-root by design: upstream docker-entrypoint.sh runs
+    # directly as the given uid when not started as root (no
+    # chown, no gosu in that branch), so user 1000:1000 with
+    # PUID/PGID 1000 below is the supported non-root path.
+    user: "1000:1000"
     # Official layout: /downloads holds the downloaded
     # files and, in its .metube subfolder, the queue,
     # history, subscriptions and any uploaded cookies.
@@ -30,9 +27,10 @@ services:
       - "18133:8081"
     environment:
       - TZ=${TZ:-Asia/Shanghai}
-      # Upstream's documented file-permission ids: the
-      # entrypoint starts as root, fixes ownership of
-      # /downloads, then drops to this uid/gid via gosu.
+      # Upstream's documented file-permission ids: when
+      # started as root the entrypoint chowns /downloads
+      # then drops to this uid/gid via gosu; started as
+      # 1000:1000 it runs directly as this uid/gid.
       - PUID=1000
       - PGID=1000
     # No command: override — the image entrypoint boots
